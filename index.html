@@ -44,6 +44,19 @@
     }
     .grid{display:grid;gap:22px}
     @media(min-width:900px){ .grid-2{grid-template-columns:1fr 1fr} }
+    .news-date{margin:0 0 6px;color:#475569;font-size:14px;font-weight:700}
+    .news-title{margin:0 0 12px;font-size:18px;line-height:1.5;color:var(--nav)}
+    .news-link{margin:18px 0 0}
+    .news-link a{
+      display:inline-block;
+      background:var(--nav);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      padding:10px 16px;
+      border-radius:8px;
+    }
+    .news-link a:hover,.news-link a:focus{opacity:.86;text-decoration:underline}
     /* ヒーロー */
     .hero{background:var(--nav);padding:0;position:relative;text-align:center}
     .hero-inner{position:relative}
@@ -99,7 +112,11 @@
       </div>
       <div class="card">
         <h2>最新情報</h2>
-        <p>最新のお知らせは準備中です。</p>
+        <p class="news-date"><time datetime="2026-08-05">2026年8月5日</time></p>
+        <h3 class="news-title">新刊『国家安全保障と「判断構造史学」』を刊行しました</h3>
+        <p>照応知研究合同会社代表社員・木村初夫の新刊『国家安全保障と「判断構造史学」―国家はなぜ引き返せなくなるのか―』が、原書房より刊行されました。</p>
+        <p>本書は、国家の重大な誤判断を、指導者個人の資質や情報不足だけでなく、「制度・情報・評価・心理・戦略・終結」からなる国家判断構造の問題として解明する、新たな研究方法を提示します。</p>
+        <p class="news-link"><a href="decision-structural-historiography.html">本書の詳しい刊行記事を読む</a></p>
       </div>
     </div>
   </section>

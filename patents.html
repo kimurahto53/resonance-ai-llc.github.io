@@ -34,6 +34,28 @@
     nav a.active{text-decoration:underline}
     section{padding:42px 0}
     .card{background:var(--card);border:1px solid #e5e7eb;border-radius:var(--radius);padding:22px}
+    .book-layout{display:grid;gap:28px;align-items:start}
+    .book-cover{
+      display:block;
+      width:100%;
+      max-width:280px;
+      height:auto;
+      margin:0 auto;
+      border:1px solid #e5e7eb;
+      border-radius:4px;
+      box-shadow:0 8px 20px rgba(15,23,42,.14);
+    }
+    .detail-link{margin:24px 0 0}
+    .detail-link a{
+      display:inline-block;
+      background:var(--nav);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      padding:10px 16px;
+      border-radius:8px;
+    }
+    .detail-link a:hover,.detail-link a:focus{opacity:.86;text-decoration:underline}
     h2{
       margin:0 0 14px;
       background:var(--nav);
@@ -44,6 +66,9 @@
     }
     .grid{display:grid;gap:22px}
     @media(min-width:900px){ .grid-2{grid-template-columns:1fr 1fr} }
+    @media(min-width:760px){
+      .book-layout{grid-template-columns:280px minmax(0,1fr)}
+    }
     footer{background:var(--nav);color:#e5e7eb;padding:28px 0}
   </style>
 </head>
@@ -73,16 +98,40 @@
     <div class="container">
       <div class="card">
         <h2>特許情報</h2>
+        <p>照応知研究合同会社では、判断セキュリティ、判断制御およびエージェント型AIに関する研究成果の知的財産化を進めています。現在、以下の5件を特許出願中です。</p>
         <ul>
-          <li>民生分野を中心としたAI制御技術の特許出願を準備中</li>
+          <li>内部状態の時間発展を考慮した判断制御装置</li>
+          <li>判断不可逆点制御装置</li>
+          <li>判断生成装置および判断基盤システム</li>
+          <li>判断力学・回復力学制御システム</li>
+          <li>専門職仮想人材生成実行システム</li>
         </ul>
+        <p>これらの発明は、人間、組織およびエージェント型AIの判断構造と判断状態を対象として、判断の安全性、修正可能性および回復可能性を高めるための技術基盤に関するものです。</p>
       </div>
 
       <div class="card" style="margin-top:22px;">
         <h2>著書</h2>
-        <ul>
-          <li>専門家向け研究書と一般読者向け解説書を準備中</li>
-        </ul>
+        <div class="book-layout">
+          <div>
+            <img class="book-cover" src="handankouzoushigaku.jpg" width="1045" height="1500" alt="木村初夫著『国家安全保障と「判断構造史学」』表紙">
+          </div>
+          <div>
+            <h3>『国家安全保障と「判断構造史学」』</h3>
+            <p><strong>― 国家はなぜ引き返せなくなるのか ―</strong></p>
+            <p>
+              <strong>著者：</strong>木村初夫<br>
+              <strong>出版社：</strong>原書房<br>
+              <strong>刊行日：</strong>2026年8月5日<br>
+              <strong>ISBN：</strong>978-4-562-07702-1
+            </p>
+            <p>国家は、なぜ重大な誤判断を生み出し、危険を認識しても引き返せなくなるのでしょうか。</p>
+            <p>本書は、国家安全保障における重大な誤判断を、指導者個人の資質や情報不足だけに帰するのではなく、その判断を生み出す「国家判断構造」そのものから解明する新たな研究方法を提示します。</p>
+            <p>国家判断構造を「制度・情報・評価・心理・戦略・終結」の六層から捉え、それらの相互作用によって選択肢が失われ、判断の修正が困難になり、国家が望ましくない方向へ進んでいく過程を分析しています。</p>
+            <p>本書で提示する「判断構造史学」は、過去の歴史を説明するだけの方法ではありません。歴史上の国家判断構造を分析することにより、現代および将来の誤判断を予防し、国家の判断修正能力と将来の選択可能性を維持するための理論的基盤を構築する試みです。</p>
+            <p>この研究は、照応知研究合同会社が推進するDecision Security（判断セキュリティ）、Internal Decision Security（内部判断セキュリティ）および国家判断セキュリティの理論的基礎にも位置づけられています。</p>
+            <p class="detail-link"><a href="decision-structural-historiography.html">本書の詳しい刊行記事を読む</a></p>
+          </div>
+        </div>
       </div>
 
       <div class="card" style="margin-top:22px;">
