@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>特許情報・著書・論文 | 照応知研究合同会社</title>
+  <style>
+    :root{
+      --nav:#0f172a;     /* 濃紺 */
+      --bg:#f8fafc;      /* 薄グレー（ページ背景） */
+      --ink:#111827;     /* 文字色 */
+      --card:#ffffff;    /* カード背景 */
+      --radius:12px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{
+      background:var(--bg);
+      color:var(--ink);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,
+        "Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic","Meiryo",sans-serif;
+      font-size:16px; line-height:1.7;
+    }
+    .container{max-width:1100px;margin:0 auto;padding:0 16px}
+    header{background:var(--nav);color:#fff}
+    .brand{display:flex;align-items:center;gap:14px;padding:18px 0}
+    .brand img{height:56px}
+    .brand h1{margin:0;font-size:22px}
+    .brand p{margin:0;opacity:.9}
+    nav{border-top:1px solid rgba(255,255,255,.12)}
+    nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:10px 0}
+    nav a{color:#fff;text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    nav a.active{text-decoration:underline}
+    section{padding:42px 0}
+    .card{background:var(--card);border:1px solid #e5e7eb;border-radius:var(--radius);padding:22px}
+    .book-layout{display:grid;gap:28px;align-items:start}
+    .book-cover{
+      display:block;
+      width:100%;
+      max-width:280px;
+      height:auto;
+      margin:0 auto;
+      border:1px solid #e5e7eb;
+      border-radius:4px;
+      box-shadow:0 8px 20px rgba(15,23,42,.14);
+    }
+    .detail-link{margin:24px 0 0}
+    .detail-link a{
+      display:inline-block;
+      background:var(--nav);
+      color:#fff;
+      text-decoration:none;
+      font-weight:700;
+      padding:10px 16px;
+      border-radius:8px;
+    }
+    .detail-link a:hover,.detail-link a:focus{opacity:.86;text-decoration:underline}
+    h2{
+      margin:0 0 14px;
+      background:var(--nav);
+      color:#fff;
+      padding:10px 14px;
+      border-radius:8px;
+      font-size:20px;
+    }
+    .grid{display:grid;gap:22px}
+    @media(min-width:900px){ .grid-2{grid-template-columns:1fr 1fr} }
+    @media(min-width:760px){
+      .book-layout{grid-template-columns:280px minmax(0,1fr)}
+    }
+    footer{background:var(--nav);color:#e5e7eb;padding:28px 0}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <img src="logo.png" alt="Company Logo">
+        <div>
+          <h1>照応知研究合同会社</h1>
+          <p>Resonant Intelligence Research LLC</p>
+        </div>
+      </div>
+      <nav>
+        <ul class="container">
+          <li><a href="index.html">トップ</a></li>
+          <li><a href="about.html">会社概要</a></li>
+          <li><a href="services.html">業務内容</a></li>
+          <li><a href="patents.html" class="active">特許情報・著書・論文</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="card">
+        <h2>特許情報</h2>
+        <p>照応知研究合同会社では、判断セキュリティ、判断制御およびエージェント型AIに関する研究成果の知的財産化を進めています。現在、以下の5件を特許出願中です。</p>
+        <ul>
+          <li>内部状態の時間発展を考慮した判断制御装置</li>
+          <li>判断不可逆点制御装置</li>
+          <li>判断生成装置および判断基盤システム</li>
+          <li>判断力学・回復力学制御システム</li>
+          <li>専門職仮想人材生成実行システム</li>
+        </ul>
+        <p>これらの発明は、人間、組織およびエージェント型AIの判断構造と判断状態を対象として、判断の安全性、修正可能性および回復可能性を高めるための技術基盤に関するものです。</p>
+      </div>
+
+      <div class="card" style="margin-top:22px;">
+        <h2>著書</h2>
+        <div class="book-layout">
+          <div>
+            <img class="book-cover" src="handankouzoushigaku.jpg" width="1045" height="1500" alt="木村初夫著『国家安全保障と「判断構造史学」』表紙">
+          </div>
+          <div>
+            <h3>『国家安全保障と「判断構造史学」』</h3>
+            <p><strong>― 国家はなぜ引き返せなくなるのか ―</strong></p>
+            <p>
+              <strong>著者：</strong>木村初夫<br>
+              <strong>出版社：</strong>原書房<br>
+              <strong>刊行日：</strong>2026年8月5日<br>
+              <strong>ISBN：</strong>978-4-562-07702-1
+            </p>
+            <p>国家は、なぜ重大な誤判断を生み出し、危険を認識しても引き返せなくなるのでしょうか。</p>
+            <p>本書は、国家安全保障における重大な誤判断を、指導者個人の資質や情報不足だけに帰するのではなく、その判断を生み出す「国家判断構造」そのものから解明する新たな研究方法を提示します。</p>
+            <p>国家判断構造を「制度・情報・評価・心理・戦略・終結」の六層から捉え、それらの相互作用によって選択肢が失われ、判断の修正が困難になり、国家が望ましくない方向へ進んでいく過程を分析しています。</p>
+            <p>本書で提示する「判断構造史学」は、過去の歴史を説明するだけの方法ではありません。歴史上の国家判断構造を分析することにより、現代および将来の誤判断を予防し、国家の判断修正能力と将来の選択可能性を維持するための理論的基盤を構築する試みです。</p>
+            <p>この研究は、照応知研究合同会社が推進するDecision Security（判断セキュリティ）、Internal Decision Security（内部判断セキュリティ）および国家判断セキュリティの理論的基礎にも位置づけられています。</p>
+            <p class="detail-link"><a href="decision-structural-historiography.html">本書の詳しい刊行記事を読む</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:22px;" id="ids-paper-i">
+        <h2>論文・研究成果 / Publications &amp; Research</h2>
+        <h3 lang="en">Internal Decision Security — Paper I</h3>
+        <p><strong>高度AIシステムのセキュリティと制御の科学的基盤の確立に向けて</strong></p>
+        <p lang="en">Toward a Scientific Foundation for the Security and Control of Advanced AI Systems</p>
+        <p><strong>著者 / Author：</strong>木村 初夫（Hatsuo Kimura）<br>
+        <strong>研究主体 / Research organization：</strong>照応知研究合同会社 / Resonant Intelligent Research LLC<br>
+        <strong>文書日付 / Document date：</strong><time datetime="2026-12-27">December 27, 2026</time><br>
+        <strong>公開版 / Version：</strong>V2.2-R00（Zenodo プレプリント / Preprint）<br>
+        <strong>DOI：</strong><a href="https://doi.org/10.5281/zenodo.25647407">10.5281/zenodo.25647407</a></p>
+        <p class="detail-link"><a href="https://doi.org/10.5281/zenodo.25647407">Zenodoで論文を閲覧 / Read the paper on Zenodo</a></p>
+
+        <h3>研究目的と科学的アプローチ</h3>
+        <p>Internal Decision Security（IDS：内部判断セキュリティ）は、エージェント型AIの内部判断構造そのものを保護対象とし、現代制御理論の適用と拡張によって、判断状態の数理的表現、状態推定、時間発展の予測、判断制御及び回復の科学的基盤の確立を目指す研究です。判断軌道が臨界点又は判断不可逆点に到達する前に、判断状態を推定・予測し、適切な介入につなげることを主要な研究課題としています。</p>
+        <p>現在のエージェント型AI（Agentic AI）及びフロンティアAI（Frontier AI）を主要な研究対象とし、将来的には汎用人工知能（AGI）及び人工超知能（ASI）の内部判断構造の保護、人間による監督可能性及び制御可能性の確保を目指します。</p>
+        <h3>V2.2の主要改訂：三層観測アーキテクチャ</h3>
+        <p>観測データ（Observable Data）の発生源を、宣言されたシステム境界に照らして次の三層に分類します。</p>
+        <ul>
+          <li><strong>L1 — 外部観測（External Observation）：</strong>入力・出力、ツール要求・実行結果、権限使用、環境からのフィードバック及び独立した監視記録。</li>
+          <li><strong>L2 — エージェント内部観測（Agent Internal Observation）：</strong>アクセス可能な目標、計画・改訂、タスク分解、メモリの参照・更新、検索選択、行動候補及び評価記録。</li>
+          <li><strong>L3 — AIモデル内部観測（AI Model Internal Observation）：</strong>許可された隠れ状態テンソル、活性化情報、Attention重み、Logits、公開された対数確率、エントロピー、プローブスコア等。</li>
+        </ul>
+        <p>ブラックボックス型IDSはL1、グレーボックス型IDSはL1及び選択されたL2（場合により限定的な提供者公開のL3由来信号）、ホワイトボックス型IDSはL1・L2及び許可されたL3内部計測を利用する理想化された観測アクセス方式です。各方式で実際に得られる観測情報は、実装・権限・取得条件に依存します。</p>
+        <h3>内部判断構造と判断状態推定</h3>
+        <p>共通の保護対象は、文脈（Context）、仮定（Assumption）、目的（Objective）、推論（Reasoning）、行動（Action）、フィードバック（Feedback）の六構成要素（CAORAF）及びその相互関係からなる内部判断構造です。三層観測データはこれに対応する判断状態を推定するための証拠であり、AIモデル内部の信号が意味的な判断状態を直接かつ完全に表すとは仮定しません。</p>
+        <p>Appendix Dの数式D.5及びD.5aは、利用可能かつ許可された観測チャネルへの射影を通じて異なる観測範囲を扱う概念的数学表現を与えます。Table 2、Table D-3、Figure 6及びFigure D-1を更新し、三層観測と六構成要素の対応、判断状態推定及び未来判断力学の関係を提示しています。</p>
+        <h3>七大研究機能</h3>
+        <ol>
+          <li>判断状態推定</li>
+          <li>判断軌道予測</li>
+          <li>臨界点・判断不可逆点予測</li>
+          <li>判断領域識別・評価</li>
+          <li>判断制御</li>
+          <li>判断回復</li>
+          <li>判断監査</li>
+        </ol>
+        <p>判断の三相条件（Three-Phase Conditions of Decision）として、構造整合性、力学的適応連続性及び未来可能性保持を提示します。五つの判断領域（正常領域、リスク領域、前臨界領域、臨界領域、判断不可逆領域）と二つの境界点である臨界点（Critical Point）及び判断不可逆点（Decision Irreversibility Point）を概念的に定義し、不可逆化前の予測的介入と回復可能性の保持を研究します。境界点の数学的条件や閾値は今後の研究課題です。</p>
+        <h3>IDS研究四部作</h3>
+        <ul>
+          <li><strong>Paper I：内部判断セキュリティ（プレプリント公開）</strong> — 内部判断構造の保護、三層観測構造、判断状態推定及び可観測性の概念的・数学的基盤。</li>
+          <li><strong>Paper II：判断力学（研究計画）</strong> — 観測チャネルの数理モデル化、判断状態の時間発展、可観測性・識別可能性、状態推定、軌道・境界点予測、判断領域及び回復可能性の解析と実験的検証。</li>
+          <li><strong>Paper III：判断制御及び回復（研究計画）</strong> — 判断領域に応じた判断可逆性制御、判断回復力学、介入時期・効果及び閉ループ制御の検証。</li>
+          <li><strong>Paper IV：判断セキュリティ一般理論（研究計画）</strong> — 先行三論文の統合と人間・組織を含む判断システムへの一般化の検討。</li>
+        </ul>
+        <p>Paper Iは概念的研究基盤を提示する査読前プレプリントです。三層観測による推定精度の向上、判断状態の可観測性、制御・回復の有効性及びAGI・ASIへの適用可能性は、数学的・実験的検証を要する研究課題です。観測アクセスは介入権限を意味しません。</p>
+
+        <div lang="en" style="border-top:1px solid #e5e7eb;margin-top:24px;padding-top:12px;">
+          <h3>Research Vision and Scientific Approach</h3>
+          <p>Internal Decision Security (IDS) identifies the internal decision structure of agentic AI as a protected object. Through the application and extension of modern control theory, IDS seeks scientific foundations for Decision State representation, estimation, prediction of temporal evolution, control, and recovery. A principal research question is whether Decision States can be estimated and predicted before their Decision Trajectories reach a Critical Point or a Decision Irreversibility Point, enabling appropriate intervention.</p>
+          <p>Contemporary Agentic AI and Frontier AI are the immediate research targets. Artificial General Intelligence (AGI) and Artificial Superintelligence (ASI) constitute the longer-term research scope, with the aim of protecting their internal decision structures and contributing to meaningful human oversight and control.</p>
+          <h3>Major Extension in V2.2: Three-Layer Observation Architecture</h3>
+          <p>Observable Data are classified by their origin relative to a declared system boundary:</p>
+          <ul>
+            <li><strong>L1 — External Observation:</strong> inputs, outputs, tool requests and outcomes, permission usage, environmental feedback, and independent monitoring records.</li>
+            <li><strong>L2 — Agent Internal Observation:</strong> accessible goals, plans and revisions, task decomposition, memory reads and updates, retrieval selections, candidate actions, and evaluation records.</li>
+            <li><strong>L3 — AI Model Internal Observation:</strong> authorized hidden-state tensors, activations, attention weights, logits, exposed log probabilities, entropy, and probe scores, among other signals.</li>
+          </ul>
+          <p>Black-box IDS uses L1; gray-box IDS uses L1 and selected L2 records (and may use limited provider-exposed L3-origin signals); white-box IDS combines L1 and L2 with authorized direct instrumentation of relevant L3 computations. These are idealized observation-access regimes. Actual evidence depends on implementation, permissions, and acquisition conditions.</p>
+          <h3>Internal Decision Structure and Decision-State Estimation</h3>
+          <p>The common protected object remains the Internal Decision Structure, comprising Context, Assumption, Objective, Reasoning, Action, and Feedback (CAORAF) and their interrelationships. Three-layer Observable Data provide evidence for estimating the associated Decision State. Model-origin signals are not assumed to be direct or complete representations of the semantic Decision State.</p>
+          <p>Equations (D.5) and (D.5a) in Appendix D provide a conceptual mathematical formulation of differing observation scopes through projection onto available and authorized channels. Table 2, Table D-3, Figure 6, and Figure D-1 have been updated to present the relationship among the three observation layers, the six Decision-State Elements, Decision-State Estimation, and Future Decision Dynamics.</p>
+          <h3>Seven Core Research Functions</h3>
+          <ol>
+            <li>Decision-State Estimation</li>
+            <li>Decision Trajectory Prediction</li>
+            <li>Decision Singular Point Prediction (Critical Point and Decision Irreversibility Point)</li>
+            <li>Decision Region Assessment</li>
+            <li>Decision Control</li>
+            <li>Decision Recovery</li>
+            <li>Decision Audit</li>
+          </ol>
+          <p>IDS proposes the Three-Phase Conditions of Decision: Structural Coherence, Dynamic Adaptive Continuity, and Future Possibility Preservation. It conceptually defines five Decision Regions (Normal, Risk, Pre-Critical, Critical, and Decision Irreversibility) and two boundaries, the Critical Point and the Decision Irreversibility Point, motivating research into predictive intervention before irreversibility and preservation of recoverability. Mathematical conditions and thresholds for the boundaries remain research questions.</p>
+          <h3>Four-Part Research Program</h3>
+          <ul>
+            <li><strong>Paper I: Internal Decision Security (published as a preprint)</strong> — conceptual and mathematical foundations for protecting internal decision structures, the three-layer observation architecture, Decision-State Estimation, and Observability.</li>
+            <li><strong>Paper II: Decision Dynamics (planned)</strong> — mathematical modeling of observation channels, temporal evolution, Observability and Identifiability, state estimation, trajectory and boundary prediction, Decision Regions, and recoverability, with empirical validation.</li>
+            <li><strong>Paper III: Decision Control and Recovery (planned)</strong> — region-dependent Decision Reversibility Control, Decision Recovery Dynamics, and validation of intervention timing, effectiveness, and closed-loop control.</li>
+            <li><strong>Paper IV: General Theory of Decision Security (planned)</strong> — integration of the preceding studies and investigation of generalization to decision systems including human and organizational systems.</li>
+          </ul>
+          <p>Paper I is a preprint presenting a conceptual research foundation. Improved estimation accuracy from three-layer observations, observability of Decision States, control and recovery effectiveness, and applicability to AGI and ASI remain subjects of mathematical and empirical validation. Observation access does not imply intervention authority.</p>
+        </div>
+
+        <h3>改訂履歴 / Revision History</h3>
+        <ul>
+          <li><strong>V2.2-R00 — <time datetime="2026-12-27">December 27, 2026</time></strong><br>
+          三層観測構造及び観測アクセス方式を導入。Appendix Dの観測モデル、関連図表、参考文献及び後続研究課題を更新。<br>
+          <span lang="en">Introduced the three-layer observation architecture and access regimes; updated the Appendix D observation model, related figures and tables, references, and subsequent research objectives.</span></li>
+          <li><strong>V2 — <time datetime="2026-12-25">December 25, 2026</time></strong><br>
+          従来掲載版：内部判断セキュリティの概念的基盤。<br>
+          <span lang="en">Previously listed preprint: conceptual foundations of Internal Decision Security.</span>
+          <a href="https://doi.org/10.5281/zenodo.25647408">旧掲載先 / Previous listing</a></li>
+        </ul>
+        <h3>論文公開先 / Access the Paper</h3>
+        <p>Zenodoにて公開（査読前プレプリント）。最新版及び過去の公開版については公開先のバージョン一覧をご確認ください。</p>
+        <p lang="en">Available as a Zenodo preprint, prior to peer review. Consult the repository's version history for current and previous releases.</p>
+        <p class="detail-link"><a href="https://doi.org/10.5281/zenodo.25647407">Zenodoで論文を閲覧 / Read the paper on Zenodo</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © 2026 照応知研究合同会社 / Resonant Intelligence Research LLC
+    </div>
+  </footer>
+</body>
+</html>
